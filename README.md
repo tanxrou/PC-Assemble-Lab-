@@ -1,103 +1,71 @@
-<img src="pc-assembly-lab-banner.svg" width="100%" />
-<div align="center">
+<p align="center"><img src="./pc-boot.svg" alt="PC Assembly Lab boot screen" width="100%"></p>
 
-  <h3>Understanding Computer Hardware Through Hands-on Practice</h3>
+<p align="center">
+  <a href="./Reflection%20PC%20Assemble%20Lab.pdf"><b>📖 Read the full reflection</b></a> •
+  <a href="#photo"><b>📸 Lab photo</b></a>
+</p>
 
-  <p>
-    A practical learning experience in computer components,
-    hardware connections, disassembly and assembly.
-  </p>
+<h2>👋 Ever wondered what is inside the box?</h2>
 
-  <img src="https://img.shields.io/badge/Activity-PC%20Assembly-blue?style=for-the-badge" alt="PC Assembly">
-  <img src="https://img.shields.io/badge/Session-Laboratory-purple?style=for-the-badge" alt="Laboratory Session">
+<p>We use computers every day, but this lab let me open one up. I took a PC apart, carefully removing the RAM, hard disk, power supply, cables and other hardware, and learned how each part connects to the motherboard.</p>
 
-</div>
+<p align="center"><img src="./pc-board.svg" alt="Motherboard map: RAM, hard disk, power supply and cables" width="100%"></p>
 
----
+<h2>🔧 Teardown log</h2>
 
-<h2>📌 About the Lab Session</h2>
+```mermaid
+flowchart LR
+    A[Open the PC] --> B[Identify connections] --> C[Remove parts carefully] --> D[Learn each function]
+```
 
-The PC Assembly Lab Session provides an opportunity to explore the internal components of a computer through hands-on activities. During this session, students learn how different hardware components work together and understand their connections to the motherboard.
+<h2>🎒 Component inventory</h2>
 
-The activity focuses on developing basic computer hardware knowledge, practical skills and confidence in handling computer components.
+<p><i>Click a part to inspect it.</i></p>
 
-<h2>🎯 Objectives</h2>
+<details>
+  <summary><b>⚡ RAM</b></summary>
+  <p>Holds the data and programs the computer is using right now. It empties when the power goes off.</p>
+</details>
+<details>
+  <summary><b>💽 Hard disk</b></summary>
+  <p>Keeps the operating system and files, even without power.</p>
+</details>
+<details>
+  <summary><b>🔌 Power supply</b></summary>
+  <p>Converts mains electricity into the power the components need.</p>
+</details>
+<details>
+  <summary><b>🧵 Cables</b></summary>
+  <p>Carry power and data. Each one has its correct connection.</p>
+</details>
+<details>
+  <summary><b>🟩 Motherboard</b></summary>
+  <p>The main board that links the components so they can work together.</p>
+</details>
 
-<ul>
-  <li>Identify the main internal components of a computer.</li>
-  <li>Understand the functions of different hardware components.</li>
-  <li>Learn how components are connected to the motherboard.</li>
-  <li>Develop proper techniques for handling computer hardware.</li>
-  <li>Gain practical experience in PC disassembly and assembly.</li>
-</ul>
+<h2>🕹️ Troubleshoot it!</h2>
 
-<h2>🔧 Activities and Components</h2>
+<p>A PC has been reassembled but it will not turn on at all. What would you check first?</p>
 
-During the lab session, we explored and disassembled several computer components, including:
+<details>
+  <summary><b>🔓 Reveal the answer</b></summary>
+  <p>Start with power: is the cable plugged in, is the power supply switched on, and are its connectors seated on the motherboard? Switch off and unplug before touching anything inside.</p>
+</details>
 
-<ul>
-  <li><b>RAM:</b> Random Access Memory used for temporary data storage.</li>
-  <li><b>Hard Disk:</b> A storage device for computer data and files.</li>
-  <li><b>Power Supply:</b> Provides electrical power to computer components.</li>
-  <li><b>Cables:</b> Connect different hardware components.</li>
-  <li><b>Motherboard Fan:</b> Cools the motherboard's chipset and power circuitry to keep the system stable.</li>
-  <li><b>Casing:</b> Protects and houses all internal computer components.</li>
-</ul>
+<h2>💾 Skills unlocked</h2>
 
-<h2>💡 Skills and Knowledge Gained</h2>
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">🧠<br><b>Technical knowledge</b></td>
+    <td align="center" width="33%">🛠️<br><b>Hardware handling</b></td>
+    <td align="center" width="33%">💪<br><b>Confidence</b></td>
+  </tr>
+</table>
 
-<ul>
-  <li>Recognising and identifying internal computer hardware.</li>
-  <li>Understanding the function of each component.</li>
-  <li>Identifying the correct hardware connections.</li>
-  <li>Handling computer components carefully to prevent damage.</li>
-  <li>Applying theoretical knowledge to real-life practical activities.</li>
-</ul>
+<blockquote>Every component has a job, and even a small mistake in cabling or installation can affect performance. The lab connected classroom theory to the real thing.</blockquote>
 
-<h2>📂 Repository Contents</h2>
+<h2 id="photo">📸 From the lab</h2>
 
-<div>
-  The following photos show our PC assembly lab session.
-  <br><br>
-  <img src="./PC%20Assemble%201.jpeg" width="50%" />
-  <br><br>
-  <img src="./PC%20Assemble%202.jpeg" width="50%" />
-  <br><br>
-  <img src="./PC%20Assemble%203.jpeg" width="50%" />
-  <br><br>
-  <img src="./PC%20Assemble%204.jpeg" width="50%" />
-  <br><br><br>
+<p align="center"><img src="./lab-photo.jpg" alt="PC Assembly Lab session" width="70%"></p>
 
-  <h3>Check out my reflection on this session!</h3>
-  <a href="Reflection%20Assignment%201.pdf">Reflection</a><br><br><br>
-
-</div>
-
-<h2>📖 Learning Outcome</h2>
-
-This practical session helped strengthen my understanding of basic computer hardware maintenance and assembly. By disassembling the computer and examining its internal components, I gained a clearer understanding of how each part functions and connects to the motherboard.
-
-The experience also taught me the importance of careful hardware handling, correct connections and following proper procedures when working with computer components.
-
-<h2>🌟 Conclusion</h2>
-
-The PC Assembly Lab Session was a valuable hands-on learning experience that connected classroom theory with practical application. It improved my technical knowledge, confidence and understanding of computer hardware.
-
-<div align="center">
-
-  <p>
-    <b>Thank you for visiting my PC Assemble Lab repository!</b>
-    <br/><br/>
-  </p>
-</div>
-
-<div align="center">
-
-  <h3>🖥️ Learn. Explore. Assemble. Understand.</h3>
-  <p><i>Building knowledge through practical experience.</i></p>
-
-</div>
-
-<footer>
-    <p align="center">&copy; 2026 Tan Xin Rou. All rights reserved.</p>
-</footer>
+<p align="center"><img src="./pc-shutdown.svg" alt="It is now safe to close the case" width="100%"></p>
