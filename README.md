@@ -66,6 +66,13 @@ flowchart LR
 
 <h2 id="photo">📸 From the lab</h2>
 
-<p align="center"><img src="./lab-photo.jpg" alt="PC Assembly Lab session" width="70%"></p>
+<p align="center"><img src="./PC%20Assemble%201.jpeg"  width="50%"></p><br>
+<p align="center"><img src="./PC%20Assemble%202.jpeg"  width="50%"></p><br>
+<p align="center"><img src="./PC%20Assemble%203.jpeg"  width="50%"></p><br>
+<p align="center"><img src="./PC%20Assemble%204.jpeg"  width="50%"></p>
 
 <p align="center"><img src="./pc-shutdown.svg" alt="It is now safe to close the case" width="100%"></p>
+
+<footer>
+    <p align="center">&copy; 2026 Tan Xin Rou. All rights reserved.</p>
+</footer>
